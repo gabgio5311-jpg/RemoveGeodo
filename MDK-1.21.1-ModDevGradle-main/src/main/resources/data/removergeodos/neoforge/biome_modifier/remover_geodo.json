@@ -1,0 +1,4 @@
+{
+  "type": "removergeodos:remover_geodo_logic",
+  "biomes": "#minecraft:is_overworld"
+}
